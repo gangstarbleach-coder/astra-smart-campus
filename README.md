@@ -1,0 +1,2 @@
+# ASTRA Smart Campus V2.0
+Static portfolio website. Open index.html in Chrome. Upload index.html, admin.webp, acl.png and README.md to a new public GitHub repository. Settings > Pages > Deploy from a branch > main > /(root) > Save. The Packet Tracer .pkt file is not included; add your original file separately if desired. The demonstration is illustrative, not a live network. Review all files for personal information before publishing.
